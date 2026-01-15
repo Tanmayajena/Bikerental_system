@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bike Rental System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Bike Rental System</h1>
+
+    <div class="bike-container">
+        <div class="bike-card">
+            <h2>Royal Enfield Classic 350</h2>
+            <p>Price: ₹1200 / day</p>
+            <button onclick="selectBike('Royal Enfield Classic 350', 1200)">Book Now</button>
+        </div>
+
+        <div class="bike-card">
+            <h2>Yamaha R15</h2>
+            <p>Price: ₹900 / day</p>
+            <button onclick="selectBike('Yamaha R15', 900)">Book Now</button>
+        </div>
+
+        <div class="bike-card">
+            <h2>Bajaj Pulsar 220</h2>
+            <p>Price: ₹800 / day</p>
+            <button onclick="selectBike('Bajaj Pulsar 220', 800)">Book Now</button>
+        </div>
+
+        <div class="bike-card">
+            <h2>Honda Activa</h2>
+            <p>Price: ₹500 / day</p>
+            <button onclick="selectBike('Honda Activa', 500)">Book Now</button>
+        </div>
+    </div>
+
+    <div class="booking-form" id="bookingForm">
+        <h2>Booking Details</h2>
+
+        <p><strong>Selected Bike:</strong> <span id="bikeName"></span></p>
+        <p><strong>Price per Day:</strong> ₹<span id="bikePrice"></span></p>
+
+        <label>Your Name:</label>
+        <input type="text" id="userName" placeholder="Enter your name">
+
+        <label>Phone Number:</label>
+        <input type="text" id="phone" placeholder="Enter phone number">
+
+        <label>Number of Days:</label>
+        <input type="number" id="days" min="1" value="1" onchange="calculateTotal()">
+
+        <p class="total">Total Amount: ₹<span id="totalAmount">0</span></p>
+
+        <button onclick="confirmBooking()">Confirm Booking</button>
+    </div>
+
+    <div class="confirmation" id="confirmation"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
